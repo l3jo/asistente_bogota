@@ -1,0 +1,82 @@
+/* Asistente flotante. Todas las clases usan el prefijo .cb- para no chocar con style.css.
+   Ajusta los colores en las variables de .cb-root para que coincidan con tu paleta. */
+.cb-root {
+  --cb-verde: #1f3d2f;
+  --cb-terracota: #b4532a;
+  --cb-dorado: #c9a24b;
+  --cb-fondo: #faf6ee;
+  --cb-texto: #1d2a22;
+  --cb-z: 900;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: var(--cb-z);
+  font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--cb-texto);
+}
+.cb-root *, .cb-root *::before, .cb-root *::after { box-sizing: border-box; }
+
+.cb-toggle {
+  width: 56px; height: 56px; border: 0; border-radius: 50%;
+  background: var(--cb-verde); color: var(--cb-dorado);
+  display: grid; place-items: center; cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .25);
+  transition: transform .2s ease, background .2s ease;
+}
+.cb-toggle:hover { background: var(--cb-terracota); transform: scale(1.06); }
+.cb-toggle svg { width: 26px; height: 26px; }
+
+.cb-panel {
+  position: absolute; right: 0; bottom: 72px;
+  width: min(380px, calc(100vw - 24px));
+  height: min(540px, calc(100vh - 120px));
+  display: flex; flex-direction: column;
+  background: var(--cb-fondo); border-radius: 16px; overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .3);
+  animation: cb-in .22s ease;
+}
+.cb-panel[hidden] { display: none; }
+@keyframes cb-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+.cb-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 16px; background: var(--cb-verde); color: #fff;
+}
+.cb-title { margin: 0; font-family: "Playfair Display", Georgia, serif; font-size: 1.1rem; font-weight: 600; }
+.cb-close { background: none; border: 0; color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer; padding: 2px 6px; border-radius: 6px; }
+
+.cb-log { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.cb-msg { max-width: 86%; padding: 10px 13px; border-radius: 14px; font-size: .93rem; line-height: 1.45; white-space: pre-wrap; }
+.cb-bot { align-self: flex-start; background: #fff; border: 1px solid rgba(31, 61, 47, .14); border-bottom-left-radius: 4px; }
+.cb-user { align-self: flex-end; background: var(--cb-verde); color: #fff; border-bottom-right-radius: 4px; }
+.cb-link { display: inline-block; margin-top: 6px; color: var(--cb-terracota); font-weight: 600; text-decoration: none; }
+.cb-link:hover { text-decoration: underline; }
+
+.cb-chips { display: flex; gap: 6px; padding: 0 14px 10px; overflow-x: auto; flex-wrap: nowrap; }
+.cb-chip {
+  flex: 0 0 auto; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--cb-terracota); background: transparent; color: var(--cb-terracota);
+  font: inherit; font-size: .8rem; white-space: nowrap;
+}
+.cb-chip:hover { background: var(--cb-terracota); color: #fff; }
+
+.cb-form { display: flex; gap: 8px; padding: 10px 14px 14px; border-top: 1px solid rgba(31, 61, 47, .12); background: #fff; }
+.cb-input {
+  flex: 1; min-width: 0; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid rgba(31, 61, 47, .3); font: inherit; font-size: .95rem; background: var(--cb-fondo); color: var(--cb-texto);
+}
+.cb-send { padding: 0 14px; border: 0; border-radius: 10px; background: var(--cb-terracota); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+
+.cb-toggle:focus-visible, .cb-close:focus-visible, .cb-chip:focus-visible,
+.cb-send:focus-visible, .cb-input:focus-visible, .cb-link:focus-visible {
+  outline: 3px solid var(--cb-dorado); outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .cb-root { right: 12px; bottom: 12px; }
+  .cb-panel { bottom: 68px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cb-panel { animation: none; }
+  .cb-toggle { transition: none; }
+}

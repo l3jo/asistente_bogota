@@ -1,0 +1,805 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f6f2">
+
+    <meta name="description" content="Bogotá en el Tiempo: descubre la historia, el patrimonio y los lugares emblemáticos de Bogotá.">
+
+    <title>Bogotá en el Tiempo | Historia y patrimonio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bogota-chatbot/chatbot/chatbot.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="reading-progress" id="reading-progress"></div>
+
+    <!-- NAVEGACIÓN -->
+    <header class="site-header">
+
+        <a href="#inicio" class="brand" aria-label="Bogotá en el Tiempo, inicio">
+            <span class="brand-mark">B</span>
+            <span>
+                BOGOTÁ
+                <i>EN EL TIEMPO</i>
+            </span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="nav-links"
+        >
+            ☰
+        </button>
+
+        <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#museo">Museo del Oro</a>
+            <a href="#plaza">Plaza de Bolívar</a>
+            <a href="#monserrate">Monserrate</a>
+            <a href="#ciudad">Parque Simón Bolívar</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="hero" id="inicio">
+
+            <video
+                class="hero-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="imagenes/fachada oro.jpg"
+            >
+                <source src="videos/video%20inicio.mp4" type="video/mp4">
+                Tu navegador no puede reproducir este video.
+            </video>
+
+            <div class="hero-shade"></div>
+
+            <div class="hero-content">
+
+                <span class="eyebrow reveal">
+                    MEMORIA · PATRIMONIO · TRANSFORMACIÓN
+                </span>
+
+                <h1 class="reveal">
+                    Bogotá,<br>
+                    una ciudad de<br>
+                    <em>muchas historias.</em>
+                </h1>
+
+                <p class="hero-copy reveal">
+                    Un recorrido por los lugares, las memorias y las
+                    transformaciones que han construido la identidad
+                    de la capital colombiana.
+                </p>
+
+                <a href="#introduccion" class="primary-link reveal">
+                    DESCUBRIR LA HISTORIA
+                    <span>↘</span>
+                </a>
+
+            </div>
+
+            <div class="hero-index">
+                <span>01</span> / UNA MIRADA A BOGOTÁ
+            </div>
+
+            <div class="hero-vertical">
+                COLOMBIA · DISTRITO CAPITAL
+            </div>
+
+        </section>
+
+        <!-- INTRODUCCIÓN -->
+        <section class="intro section-shell reveal" id="introduccion">
+
+            <span class="section-kicker">
+                UNA CIUDAD EN CONSTANTE CAMBIO
+            </span>
+
+            <div class="intro-grid">
+
+                <h2>
+                    El pasado permanece<br>
+                    en cada rincón de<br>
+                    <em>la ciudad.</em>
+                </h2>
+
+                <p>
+                    Bogotá es una ciudad donde conviven diferentes épocas.
+                    Sus calles, edificios, plazas y espacios naturales
+                    conservan fragmentos de una historia que continúa
+                    transformándose con el paso del tiempo.
+
+                    Este recorrido propone descubrir algunos de sus
+                    lugares más representativos y comprender su
+                    importancia cultural, histórica y social.
+                </p>
+
+            </div>
+
+            <div class="intro-line">
+                <span>BOGOTÁ D. C.</span>
+                <span>HISTORIA Y CULTURA</span>
+                <span>COLOMBIA</span>
+            </div>
+
+        </section>
+
+        <!-- MUSEO DEL ORO -->
+        <section class="place-section museum-section" id="museo">
+
+            <div class="section-shell">
+
+                <div class="section-heading reveal">
+
+                    <div>
+                        <span class="section-number">01 / PATRIMONIO</span>
+                        <h2>Museo <em>del Oro</em></h2>
+                    </div>
+
+                    <p>
+                        Un espacio dedicado a preservar y compartir
+                        el legado de las sociedades indígenas
+                        prehispánicas de Colombia.
+                    </p>
+
+                </div>
+
+                <div class="feature-layout reveal">
+
+                    <div class="photo-frame">
+
+                        <img
+                            src="imagenes/fachada oro.jpg"
+                            alt="Fachada del Museo del Oro de Bogotá"
+                            loading="lazy"
+                        >
+
+                        <span class="photo-label">
+                            CULTURA · MEMORIA
+                        </span>
+
+                    </div>
+
+                    <div class="feature-copy">
+
+                        <span class="gold-line"></span>
+
+                        <h3>
+                            El legado de una
+                            riqueza cultural
+                            extraordinaria.
+                        </h3>
+
+                        <p>
+                            El Museo del Oro, administrado por el Banco
+                            de la República, conserva una de las
+                            colecciones arqueológicas más importantes
+                            de Colombia.
+                        </p>
+
+                        <p>
+                            Sus piezas permiten acercarse a las
+                            tradiciones, conocimientos y formas de
+                            organización de diferentes pueblos
+                            indígenas que habitaron el territorio.
+                        </p>
+
+                        <a
+                            href="https://www.banrepcultural.org/bogota/museo-del-oro"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="text-link"
+                        >
+                            CONOCER EL MUSEO ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- LÍNEA HISTÓRICA -->
+                <div class="history-strip">
+
+                    <article class="history-card reveal">
+                        <span>01</span>
+                        <h4>Orígenes</h4>
+                        <p>
+                            Las sociedades indígenas desarrollaron
+                            conocimientos y técnicas extraordinarias
+                            de trabajo con metales.
+                        </p>
+                    </article>
+
+                    <article class="history-card reveal">
+                        <span>02</span>
+                        <h4>Conservación</h4>
+                        <p>
+                            La colección permite proteger objetos
+                            fundamentales para comprender el pasado.
+                        </p>
+                    </article>
+
+                    <article class="history-card reveal">
+                        <span>03</span>
+                        <h4>Investigación</h4>
+                        <p>
+                            El patrimonio arqueológico se estudia
+                            y se comparte con nuevas generaciones.
+                        </p>
+                    </article>
+
+                    <article class="history-card reveal">
+                        <span>04</span>
+                        <h4>Actualidad</h4>
+                        <p>
+                            El museo continúa siendo un referente
+                            cultural y educativo del país.
+                        </p>
+                    </article>
+
+                </div>
+
+                <!-- GALERÍA DEL MUSEO -->
+                <div class="gallery-heading reveal">
+
+                    <div>
+                        <span class="section-kicker">ARCHIVO VISUAL</span>
+                        <h3>Un patrimonio que permanece</h3>
+                    </div>
+
+                    <p>Selecciona una fotografía para ampliarla.</p>
+
+                </div>
+
+                <div class="photo-grid museum-gallery">
+
+                    <figure class="gallery-item tall reveal">
+                        <img
+                            src="imagenes/fachada oro antigua.jpg"
+                            alt="Aspecto antiguo del Museo del Oro"
+                            loading="lazy"
+                        >
+                        <figcaption>Memoria arquitectónica</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/fachada oro media.jpg"
+                            alt="Vista del edificio del museo"
+                            loading="lazy"
+                        >
+                        <figcaption>El museo y su arquitectura</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/exibicion oro.jpg"
+                            alt="Exhibición de piezas de oro"
+                            loading="lazy"
+                        >
+                        <figcaption>Arte y conocimiento</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item wide reveal">
+                        <img
+                            src="imagenes/exibicion oro media.jpg"
+                            alt="Colección de objetos arqueológicos"
+                            loading="lazy"
+                        >
+                        <figcaption>Objetos de valor histórico</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/exibicion oro moderna.jpg"
+                            alt="Exhibición moderna del museo"
+                            loading="lazy"
+                        >
+                        <figcaption>Una mirada contemporánea</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/tesoros oro.jpg"
+                            alt="Piezas de orfebrería prehispánica"
+                            loading="lazy"
+                        >
+                        <figcaption>Tesoros prehispánicos</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/tesoros oro nuevo.jpg"
+                            alt="Colección de piezas arqueológicas"
+                            loading="lazy"
+                        >
+                        <figcaption>El valor de la memoria</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/tesoro oro nuevo.jpg"
+                            alt="Detalle de una pieza de oro"
+                            loading="lazy"
+                        >
+                        <figcaption>Detalles de la orfebrería</figcaption>
+                    </figure>
+
+                </div>
+
+                <p class="gallery-note">
+                    Las fotografías forman parte del recorrido visual
+                    del patrimonio cultural.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- PLAZA DE BOLÍVAR -->
+        <section class="place-section plaza-section" id="plaza">
+
+            <div class="section-shell">
+
+                <div class="section-heading reveal">
+
+                    <div>
+                        <span class="section-number">02 / HISTORIA URBANA</span>
+                        <h2>Plaza <em>de Bolívar</em></h2>
+                    </div>
+
+                    <p>
+                        El corazón histórico, político y simbólico
+                        de Bogotá.
+                    </p>
+
+                </div>
+
+                <div class="plaza-feature reveal">
+
+                    <img
+                        src="imagenes/plaza bolivar.jpg"
+                        alt="Vista de la Plaza de Bolívar de Bogotá"
+                        loading="lazy"
+                    >
+
+                    <div class="plaza-overlay">
+
+                        <span>EL CENTRO DE LA HISTORIA</span>
+
+                        <h3>
+                            Un lugar donde<br>
+                            se encuentra la memoria.
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <div class="story-columns reveal">
+
+                    <div>
+                        <span class="section-kicker">UN ESPACIO EMBLEMÁTICO</span>
+                        <h3>
+                            La plaza como escenario
+                            de la vida nacional.
+                        </h3>
+                    </div>
+
+                    <div>
+
+                        <p>
+                            La Plaza de Bolívar es uno de los espacios
+                            públicos más representativos de Colombia.
+                            A lo largo de su historia ha sido escenario
+                            de acontecimientos políticos, sociales,
+                            culturales y religiosos.
+                        </p>
+
+                        <p>
+                            A su alrededor se encuentran edificios
+                            fundamentales para la vida institucional
+                            del país, como la Catedral Primada,
+                            el Capitolio Nacional y el Palacio Liévano.
+                        </p>
+
+                        <p>
+                            Su arquitectura y su actividad cotidiana
+                            permiten observar cómo el pasado y el
+                            presente se relacionan en el centro
+                            histórico de la capital.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- GALERÍA PLAZA -->
+                <div class="gallery-heading reveal">
+
+                    <div>
+                        <span class="section-kicker">EVOLUCIÓN URBANA</span>
+                        <h3>La plaza a través del tiempo</h3>
+                    </div>
+
+                    <p>Un espacio que conserva la memoria colectiva.</p>
+
+                </div>
+
+                <div class="plaza-gallery">
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/plaza moderno.jpg"
+                            alt="Vista de la Plaza de Bolívar"
+                            loading="lazy"
+                        >
+                        <figcaption>La plaza y su entorno</figcaption>
+                    </figure>
+
+                    <div class="plaza-quote reveal">
+
+                        <span>“</span>
+
+                        <p>
+                            Las ciudades también cuentan su historia
+                            a través de sus espacios públicos.
+                        </p>
+
+                        <small>BOGOTÁ EN EL TIEMPO</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MONSERRATE -->
+        <section class="place-section mountain-section" id="monserrate">
+
+            <div class="section-shell">
+
+                <div class="section-heading reveal">
+
+                    <div>
+                        <span class="section-number">03 / PAISAJE Y TRADICIÓN</span>
+                        <h2><em>Monserrate</em></h2>
+                    </div>
+
+                    <p>
+                        Un símbolo de Bogotá que conecta paisaje,
+                        tradición y espiritualidad.
+                    </p>
+
+                </div>
+
+                <div class="mountain-hero reveal">
+
+                    <img
+                        src="imagenes/monserrate.jpg"
+                        alt="Vista del cerro de Monserrate en Bogotá"
+                        loading="lazy"
+                    >
+
+                    <div class="mountain-caption">
+
+                        <span>BOGOTÁ DESDE LAS ALTURAS</span>
+
+                        <h3>
+                            Una perspectiva<br>
+                            diferente de la ciudad.
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <div class="story-columns reveal">
+
+                    <div>
+
+                        <span class="section-kicker">UN REFERENTE CAPITALINO</span>
+
+                        <h3>
+                            Entre montañas,
+                            historia y ciudad.
+                        </h3>
+
+                    </div>
+
+                    <div>
+
+                        <p>
+                            El cerro de Monserrate es uno de los
+                            referentes geográficos y culturales
+                            más reconocidos de Bogotá.
+                        </p>
+
+                        <p>
+                            Su santuario y las tradiciones asociadas
+                            a este lugar han hecho de él un destino
+                            importante para visitantes y habitantes
+                            de la ciudad.
+                        </p>
+
+                        <p>
+                            Desde sus alturas se puede contemplar
+                            una amplia panorámica urbana, donde
+                            se aprecia la relación entre la
+                            naturaleza y el crecimiento de Bogotá.
+                        </p>
+
+                        <a
+                            href="https://monserrate.co/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="text-link"
+                        >
+                            INFORMACIÓN DE MONSERRATE ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- GALERÍA MONSERRATE -->
+                <div class="gallery-heading reveal">
+
+                    <div>
+                        <span class="section-kicker">PAISAJE Y TRANSFORMACIÓN</span>
+                        <h3>El cerro y sus caminos</h3>
+                    </div>
+
+                    <p>Una mirada a uno de los paisajes más reconocibles.</p>
+
+                </div>
+
+                <div class="photo-grid mountain-gallery">
+
+                    <figure class="gallery-item tall reveal">
+                        <img
+                            src="imagenes/monserrate medio.jpg"
+                            alt="Paisaje del cerro de Monserrate"
+                            loading="lazy"
+                        >
+                        <figcaption>El paisaje del cerro</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/monserrate moderno.jpg"
+                            alt="Monserrate y la ciudad"
+                            loading="lazy"
+                        >
+                        <figcaption>Una ciudad desde las alturas</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/tranvia monserrate.jpg"
+                            alt="Transporte histórico de Monserrate"
+                            loading="lazy"
+                        >
+                        <figcaption>Historia del transporte</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item wide reveal">
+                        <img
+                            src="imagenes/tranvia monserrate moderno.jpg"
+                            alt="Vista del sistema de transporte de Monserrate"
+                            loading="lazy"
+                        >
+                        <figcaption>La conexión con la montaña</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/tranvia moderno.jpg"
+                            alt="Transporte en el cerro"
+                            loading="lazy"
+                        >
+                        <figcaption>Tradición y modernidad</figcaption>
+                    </figure>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PARQUE SIMÓN BOLÍVAR -->
+        <section class="place-section city-section" id="ciudad">
+
+            <div class="section-shell">
+
+                <div class="section-heading reveal">
+
+                    <div>
+                        <span class="section-number">04 / NATURALEZA Y CIUDAD</span>
+                        <h2>Parque <em>Simón Bolívar</em></h2>
+                    </div>
+
+                    <p>
+                        Un espacio de encuentro, recreación
+                        y naturaleza en medio de la capital.
+                    </p>
+
+                </div>
+
+                <div class="city-intro reveal">
+
+                    <p>
+                        El Parque Metropolitano Simón Bolívar es uno
+                        de los espacios verdes más importantes de Bogotá.
+                        Sus zonas naturales, senderos y espacios abiertos
+                        hacen parte de la vida cotidiana de la ciudad
+                        y ofrecen un lugar para el descanso, el deporte
+                        y la cultura.
+                    </p>
+
+                </div>
+
+                <div class="photo-grid city-gallery">
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/lago simon.jpg"
+                            alt="Lago del Parque Simón Bolívar"
+                            loading="lazy"
+                        >
+                        <figcaption>El paisaje del lago</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/lago medio.jpg"
+                            alt="Zona natural del parque"
+                            loading="lazy"
+                        >
+                        <figcaption>Naturaleza y ciudad</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal">
+                        <img
+                            src="imagenes/lago moderno.jpg"
+                            alt="Vista actual del entorno del lago"
+                            loading="lazy"
+                        >
+                        <figcaption>Un espacio para encontrarse</figcaption>
+                    </figure>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CIERRE -->
+        <section class="closing section-shell reveal">
+
+            <span class="section-number">BOGOTÁ · UNA HISTORIA VIVA</span>
+
+            <h2>
+                La historia no termina.<br>
+                <em>Se sigue construyendo.</em>
+            </h2>
+
+            <p>
+                Cada lugar guarda una memoria y cada generación
+                transforma la ciudad. Bogotá es una historia
+                que continúa escribiéndose.
+            </p>
+
+            <a href="#inicio" class="primary-link">
+                VOLVER AL INICIO
+                <span>↑</span>
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+
+        <a href="#inicio" class="brand">
+            <span class="brand-mark">B</span>
+            <span>
+                BOGOTÁ
+                <i>EN EL TIEMPO</i>
+            </span>
+        </a>
+
+        <p>
+            Un recorrido por la historia, la cultura y el patrimonio
+            de Bogotá.
+        </p>
+
+        <span>© 2026 · BOGOTÁ EN EL TIEMPO</span>
+
+    </footer>
+
+    <!-- VISOR DE FOTOGRAFÍAS -->
+    <div
+        class="lightbox"
+        id="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Visor de fotografías"
+        aria-hidden="true"
+    >
+
+        <button
+            class="lightbox-close"
+            id="lightbox-close"
+            type="button"
+            aria-label="Cerrar fotografía"
+        >
+            &times;
+        </button>
+
+        <button
+            class="lightbox-arrow prev"
+            id="lightbox-prev"
+            type="button"
+            aria-label="Fotografía anterior"
+        >
+            ‹
+        </button>
+
+        <figure>
+
+            <img
+                src=""
+                alt=""
+                id="lightbox-image"
+            >
+
+            <figcaption id="lightbox-caption"></figcaption>
+
+        </figure>
+
+        <button
+            class="lightbox-arrow next"
+            id="lightbox-next"
+            type="button"
+            aria-label="Fotografía siguiente"
+        >
+            ›
+        </button>
+
+        <div class="lightbox-count" id="lightbox-count">
+            01 / 01
+        </div>
+
+    </div>
+
+    <script src="bogota-chatbot/chatbot/chatbot-data.js" defer></script>
+    <script src="bogota-chatbot/chatbot/chatbot.js" defer></script>
+</body>
+</html>
