@@ -5,13 +5,13 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const SITE = path.resolve(__dirname, "..");               // raíz del sitio (donde está index.html)
+const SITE = path.resolve(__dirname, "..", "..");         // raíz del repo (donde está index.html)
 const PORT = process.env.PORT || 3000;
 const API_KEY = process.env.ANTHROPIC_API_KEY?.trim();
 const MODEL = process.env.CLAUDE_MODEL || "claude-sonnet-5-5";
 
 // Una sola fuente de verdad: lee la misma base de conocimiento que usa el navegador.
-const src = fs.readFileSync(path.join(SITE, "chatbot", "chatbot-data.js"), "utf8");
+const src = fs.readFileSync(path.join(SITE, "bogota-chatbot", "chatbot", "chatbot-data.js"), "utf8");
 const sandbox = {};
 new Function("window", src)(sandbox);
 const KB = sandbox.CHATBOT_DATA;
@@ -29,8 +29,11 @@ const app = express();
 app.use(express.json({ limit: "20kb" }));
 
 // No exponer el servidor, dependencias ni el repositorio como archivos estáticos.
+// Se decodifica la ruta para que variantes como "chatbot%2Dserver" no esquiven el filtro.
 app.use((req, res, next) => {
-  if (/^\/(chatbot-server|node_modules|\.git)(\/|$)/i.test(req.path)) return res.status(404).end();
+  let p;
+  try { p = decodeURIComponent(req.path); } catch { return res.status(400).end(); }
+  if (/^\/(bogota-chatbot\/chatbot-server|node_modules|\.git)(\/|$)/i.test(p)) return res.status(404).end();
   next();
 });
 app.use(express.static(SITE)); // dotfiles (.env) se ignoran por defecto
